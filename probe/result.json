@@ -1,65 +1,115 @@
 {
- "run_at_utc": "2026-10-26T06:21:07",
+ "run_at_utc": "2026-12-16T02:09:47+00:00",
  "results": [
   {
    "status": 200,
-   "sec": 4.73,
+   "sec": 1.21,
+   "final_url": "https://seibro.or.kr/",
+   "bytes": 34707,
+   "cookies": [],
+   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(",
+   "name": "seibro_home",
+   "ok": true
+  },
+  {
+   "status": 200,
+   "sec": 1.2,
+   "final_url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/etf/BIP_CNTS06030V.xml&menuNo=179",
+   "bytes": 34707,
+   "cookies": [],
+   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(",
    "name": "seibro_page",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.24,
-   "rows": 0,
-   "list_cnt": 3551,
-   "bytes": 240,
-   "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n\n\n<result beforeServletCall=\"1792995657472\" result=\"1\" next=\"false\" beforeEJBCall=\"1792995657475\" afterServletCall=\"1792995657536\" afterEJBCall=\"1792995657536\">\n    <LIST_CNT value=\"3551\"/>\n</result>\n",
-   "name": "seibro_count",
-   "ok": true
-  },
-  {
-   "status": 200,
-   "sec": 0.87,
+   "sec": 1.0,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 15217,
-   "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n\n\n<vector beforeServletCall=\"1792995658710\" beforeEJBCall=\"1792995658714\" afterServletCall=\"1792995659398\" afterEJBCall=\"1792995659398\" result=\"30\">\n    <data vectorkey=\"0\" type=\"Document\">\n        <result><ISIN value=\"KR70086C0007\"/><KOR_SECN_NM value=\"TIGER 리츠부동산인프라10채권혼합액티브\"/><ETF_SORT_CD value=\"Z0101\"/><ISSUCO_CUSTNO value=\"263629\"/><RGT_STD_DT value=\"20",
-   "name": "seibro_page30",
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_count_build",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.84,
+   "sec": 1.01,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 15217,
-   "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n\n\n<vector beforeServletCall=\"1792995660576\" beforeEJBCall=\"1792995660580\" afterServletCall=\"1792995661236\" afterEJBCall=\"1792995661236\" result=\"30\">\n    <data vectorkey=\"0\" type=\"Document\">\n        <result><ISIN value=\"KR70086C0007\"/><KOR_SECN_NM value=\"TIGER 리츠부동산인프라10채권혼합액티브\"/><ETF_SORT_CD value=\"Z0101\"/><ISSUCO_CUSTNO value=\"263629\"/><RGT_STD_DT value=\"20",
-   "name": "seibro_bulk5000",
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_list30_build",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.95,
-   "rows": 20,
-   "with_tax": 20,
-   "sample": "[{\"fid\": \"2ETF01\", \"divPrevDt\": \"20260729\", \"divDt\": \"20260730\", \"payGijunDt\": \"20260731\", \"payDt\": \"20260804\", \"divAmt\": 183, \"taxDivAmt\": 168, \"divRt\": 0.2046}, {\"fid\": \"2ETF01\", \"divPrevDt\": \"20260428\", \"divDt\": \"20260429\", \"payGijunDt\": \"20260430\", \"payDt\": \"20260506\", \"divAmt\": 446, \"taxDivAmt\": 446, \"divRt\": 0.4449}]",
-   "name": "funetf_divBasic_KR7069500007",
-   "ok": true
+   "sec": 4.38,
+   "rows": 0,
+   "list_cnt": null,
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_count_y1",
+   "ok": false
   },
   {
    "status": 200,
-   "sec": 1.07,
-   "rows": 20,
+   "sec": 0.53,
+   "rows": 0,
+   "list_cnt": null,
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_list30_y1",
+   "ok": false
+  },
+  {
+   "status": 200,
+   "sec": 1.02,
+   "rows": 0,
+   "list_cnt": null,
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_count_m3",
+   "ok": false
+  },
+  {
+   "status": 200,
+   "sec": 0.51,
+   "rows": 0,
+   "list_cnt": null,
+   "bytes": 545,
+   "ctype": "text/html",
+   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "name": "seibro_list30_m3",
+   "ok": false
+  },
+  {
+   "status": 403,
+   "sec": 0.79,
+   "rows": 0,
    "with_tax": 0,
-   "sample": "[{\"fid\": null, \"divPrevDt\": \"20260729\", \"divDt\": \"20260730\", \"payGijunDt\": \"20260731\", \"payDt\": \"20260804\", \"divAmt\": 133, \"taxDivAmt\": null, \"divRt\": 0.149}, {\"fid\": null, \"divPrevDt\": \"20260428\", \"divDt\": \"20260429\", \"payGijunDt\": \"20260430\", \"payDt\": \"20260506\", \"divAmt\": 450, \"taxDivAmt\": null, \"divRt\": 0.4487}]",
+   "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
+   "name": "funetf_divBasic_KR7069500007",
+   "ok": false
+  },
+  {
+   "status": 403,
+   "sec": 0.1,
+   "rows": 0,
+   "with_tax": 0,
+   "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
    "name": "funetf_divBasic_KR7102110004",
-   "ok": true
+   "ok": false
   },
   {
    "status": 200,
-   "sec": 1.56,
-   "rows": 1183,
-   "sample": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 86160, \"risefall\": \"5\", \"changeVal\": -915, \"changeRate\": -1.05, \"nav\": 86168.0, \"threeMonthEarnRate\": -22.9443, \"quant\": 24236438, \"amonut\": 2099683, \"marketSum\": 215357}]",
+   "sec": 1.39,
+   "rows": 1199,
+   "raw": "[{\"itemcode\": \"360750\", \"etfTabCode\": 4, \"itemname\": \"TIGER 미국S&P500\", \"nowVal\": 23130, \"risefall\": \"5\", \"changeVal\": -330, \"changeRate\": -1.41, \"nav\": 23173.0, \"threeMonthEarnRate\": -8.2342, \"quant\": 21084132, \"amonut\": 486289, \"marketSum\": 199369}]",
    "name": "naver_etf_list",
    "ok": true
   }
