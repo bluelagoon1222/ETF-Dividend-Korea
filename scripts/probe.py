@@ -116,10 +116,40 @@ def naver():
         record("naver_etf_list", False, error=str(e)[:300])
 
 
+def official():
+    """Reachability of official/keyed routes from the runner (no key sent: we only
+    want to see whether the service answers with its own 'no key' message)."""
+    targets = (
+        ("seibro_openplatform_home", "https://openplatform.seibro.or.kr/"),
+        ("seibro_openapi_nokey", "https://seibro.or.kr/OpenPlatform/callOpenAPI.jsp?key=&apiId=getDivInfo&params="),
+        ("datagokr_ksd_corp_getDivInfo_nokey", "https://apis.data.go.kr/B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1"),
+        ("datagokr_fsc_etf_price_nokey",
+         "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json"),
+        ("krx_openapi_home", "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd"),
+        ("krx_openapi_etf_nokey", "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd?basDd=20261215"),
+        ("kind_etf_dist_doc", "https://kind.krx.co.kr/external/2026/04/28/001484/20260428003174/68659.htm"),
+        ("opendart_nokey", "https://opendart.fss.or.kr/api/list.json?crtfc_key="),
+    )
+    for name, url in targets:
+        t = time.time()
+        try:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            enc = r.encoding or "utf-8"
+            if "kind.krx" in url:
+                enc = r.apparent_encoding or "euc-kr"
+            record(name, r.status_code < 500, status=r.status_code, sec=round(time.time() - t, 2),
+                   final_url=r.url, bytes=len(r.content), ctype=r.headers.get("Content-Type"),
+                   raw=r.content[:2500].decode(enc, "replace"))
+        except Exception as e:
+            record(name, False, error=str(e)[:300])
+        time.sleep(0.5)
+
+
 if __name__ == "__main__":
     seibro()
     funetf()
     naver()
+    official()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"run_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                "results": results}, ensure_ascii=False, indent=1), encoding="utf-8")
