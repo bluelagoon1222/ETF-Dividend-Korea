@@ -1,9 +1,9 @@
 {
- "run_at_utc": "2026-12-16T02:58:32+00:00",
+ "run_at_utc": "2026-12-16T03:00:26+00:00",
  "results": [
   {
    "status": 200,
-   "sec": 1.1,
+   "sec": 5.02,
    "final_url": "https://seibro.or.kr/",
    "bytes": 34707,
    "cookies": [],
@@ -13,7 +13,7 @@
   },
   {
    "status": 200,
-   "sec": 1.07,
+   "sec": 4.16,
    "final_url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/etf/BIP_CNTS06030V.xml&menuNo=179",
    "bytes": 34707,
    "cookies": [],
@@ -23,7 +23,7 @@
   },
   {
    "status": 200,
-   "sec": 0.91,
+   "sec": 1.0,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -34,7 +34,7 @@
   },
   {
    "status": 200,
-   "sec": 0.91,
+   "sec": 1.18,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -45,7 +45,7 @@
   },
   {
    "status": 200,
-   "sec": 0.92,
+   "sec": 1.21,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -56,7 +56,7 @@
   },
   {
    "status": 200,
-   "sec": 0.92,
+   "sec": 0.99,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -67,7 +67,7 @@
   },
   {
    "status": 200,
-   "sec": 0.92,
+   "sec": 1.02,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -78,7 +78,7 @@
   },
   {
    "status": 200,
-   "sec": 0.92,
+   "sec": 1.19,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -89,7 +89,7 @@
   },
   {
    "status": 403,
-   "sec": 0.57,
+   "sec": 1.07,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -98,7 +98,7 @@
   },
   {
    "status": 403,
-   "sec": 0.12,
+   "sec": 0.14,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -107,15 +107,15 @@
   },
   {
    "status": 200,
-   "sec": 1.31,
+   "sec": 1.67,
    "rows": 1199,
-   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 77945, \"risefall\": \"2\", \"changeVal\": 435, \"changeRate\": 0.56, \"nav\": 77855.0, \"threeMonthEarnRate\": -25.5627, \"quant\": 9151341, \"amonut\": 698999, \"marketSum\": 200085}]",
+   "raw": "[{\"itemcode\": \"360750\", \"etfTabCode\": 4, \"itemname\": \"TIGER 미국S&P500\", \"nowVal\": 23220, \"risefall\": \"5\", \"changeVal\": -240, \"changeRate\": -1.02, \"nav\": 23133.0, \"threeMonthEarnRate\": -8.2342, \"quant\": 24922122, \"amonut\": 575093, \"marketSum\": 200145}]",
    "name": "naver_etf_list",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.92,
+   "sec": 0.99,
    "final_url": "https://openplatform.seibro.or.kr/",
    "bytes": 545,
    "ctype": "text/html",
@@ -125,7 +125,7 @@
   },
   {
    "status": 200,
-   "sec": 0.91,
+   "sec": 1.16,
    "final_url": "https://seibro.or.kr/OpenPlatform/callOpenAPI.jsp?key=&apiId=getDivInfo&params=",
    "bytes": 545,
    "ctype": "text/html",
@@ -135,7 +135,7 @@
   },
   {
    "status": 401,
-   "sec": 0.79,
+   "sec": 1.01,
    "final_url": "https://apis.data.go.kr/B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1",
    "bytes": 260,
    "ctype": "application/xml",
@@ -145,7 +145,7 @@
   },
   {
    "status": 400,
-   "sec": 0.63,
+   "sec": 1.38,
    "final_url": "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json",
    "bytes": 218,
    "ctype": "application/json",
@@ -155,7 +155,7 @@
   },
   {
    "status": 200,
-   "sec": 0.98,
+   "sec": 0.43,
    "final_url": "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd",
    "bytes": 22006,
    "ctype": "text/html; charset=utf-8",
@@ -165,7 +165,7 @@
   },
   {
    "status": 401,
-   "sec": 0.51,
+   "sec": 0.44,
    "final_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd?basDd=20261215",
    "bytes": 47,
    "ctype": "application/json;charset=utf-8",
@@ -175,7 +175,7 @@
   },
   {
    "status": 200,
-   "sec": 1.12,
+   "sec": 0.97,
    "final_url": "https://kind.krx.co.kr/external/2026/04/28/001484/20260428003174/68659.htm",
    "bytes": 213246,
    "ctype": "text/html",
@@ -185,12 +185,26 @@
   },
   {
    "status": 200,
-   "sec": 0.67,
+   "sec": 0.97,
    "final_url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=",
    "bytes": 64,
    "ctype": "application/json;charset=UTF-8",
    "raw": "{\"status\":\"100\",\"message\":\"인증키가 누락되었습니다.\"}",
    "name": "opendart_nokey",
+   "ok": true
+  },
+  {
+   "status": 200,
+   "chars": 23381,
+   "name": "kind_doc_text",
+   "ok": true
+  },
+  {
+   "status": 200,
+   "bytes": 1650,
+   "hits": 0,
+   "acptno": [],
+   "name": "kind_search",
    "ok": true
   }
  ]
