@@ -1,9 +1,9 @@
 {
- "run_at_utc": "2026-12-16T03:02:09+00:00",
+ "run_at_utc": "2026-12-16T03:04:54+00:00",
  "results": [
   {
    "status": 200,
-   "sec": 1.11,
+   "sec": 1.21,
    "final_url": "https://seibro.or.kr/",
    "bytes": 34707,
    "cookies": [],
@@ -13,7 +13,7 @@
   },
   {
    "status": 200,
-   "sec": 0.71,
+   "sec": 2.18,
    "final_url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/etf/BIP_CNTS06030V.xml&menuNo=179",
    "bytes": 34707,
    "cookies": [],
@@ -23,7 +23,7 @@
   },
   {
    "status": 200,
-   "sec": 0.56,
+   "sec": 0.89,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -34,7 +34,7 @@
   },
   {
    "status": 200,
-   "sec": 0.55,
+   "sec": 0.97,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -45,7 +45,7 @@
   },
   {
    "status": 200,
-   "sec": 0.53,
+   "sec": 0.98,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -56,7 +56,7 @@
   },
   {
    "status": 200,
-   "sec": 0.55,
+   "sec": 1.0,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -67,7 +67,7 @@
   },
   {
    "status": 200,
-   "sec": 0.55,
+   "sec": 0.5,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -78,7 +78,7 @@
   },
   {
    "status": 200,
-   "sec": 0.55,
+   "sec": 0.92,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -89,7 +89,7 @@
   },
   {
    "status": 403,
-   "sec": 0.67,
+   "sec": 0.81,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -98,7 +98,7 @@
   },
   {
    "status": 403,
-   "sec": 0.03,
+   "sec": 0.1,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -107,15 +107,15 @@
   },
   {
    "status": 200,
-   "sec": 1.33,
+   "sec": 1.53,
    "rows": 1199,
-   "raw": "[{\"itemcode\": \"360750\", \"etfTabCode\": 4, \"itemname\": \"TIGER 미국S&P500\", \"nowVal\": 23230, \"risefall\": \"5\", \"changeVal\": -230, \"changeRate\": -0.98, \"nav\": 23149.0, \"threeMonthEarnRate\": -8.2342, \"quant\": 24934626, \"amonut\": 575384, \"marketSum\": 200231}]",
+   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 78085, \"risefall\": \"2\", \"changeVal\": 575, \"changeRate\": 0.74, \"nav\": 78067.0, \"threeMonthEarnRate\": -25.5627, \"quant\": 9313808, \"amonut\": 711668, \"marketSum\": 200444}]",
    "name": "naver_etf_list",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.73,
+   "sec": 1.0,
    "final_url": "https://openplatform.seibro.or.kr/",
    "bytes": 545,
    "ctype": "text/html",
@@ -125,7 +125,7 @@
   },
   {
    "status": 200,
-   "sec": 0.54,
+   "sec": 0.49,
    "final_url": "https://seibro.or.kr/OpenPlatform/callOpenAPI.jsp?key=&apiId=getDivInfo&params=",
    "bytes": 545,
    "ctype": "text/html",
@@ -134,28 +134,18 @@
    "ok": true
   },
   {
-   "status": 401,
-   "sec": 1.0,
-   "final_url": "https://apis.data.go.kr/B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1",
-   "bytes": 260,
-   "ctype": "application/xml",
-   "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NULL</errMsg>\n  <returnAuthMsg>서비스 접근거부</returnAuthMsg>\n  <returnReasonCode>20</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x74ed1c84d4c0>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'",
    "name": "datagokr_ksd_corp_getDivInfo_nokey",
-   "ok": true
+   "ok": false
   },
   {
-   "status": 400,
-   "sec": 0.66,
-   "final_url": "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json",
-   "bytes": 218,
-   "ctype": "application/json",
-   "raw": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x74ed1c84ec90>, 'Connectio",
    "name": "datagokr_fsc_etf_price_nokey",
-   "ok": true
+   "ok": false
   },
   {
    "status": 200,
-   "sec": 1.09,
+   "sec": 0.43,
    "final_url": "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd",
    "bytes": 22006,
    "ctype": "text/html; charset=utf-8",
@@ -165,7 +155,7 @@
   },
   {
    "status": 401,
-   "sec": 0.75,
+   "sec": 0.84,
    "final_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd?basDd=20261215",
    "bytes": 47,
    "ctype": "application/json;charset=utf-8",
@@ -174,52 +164,24 @@
    "ok": true
   },
   {
-   "status": 403,
-   "sec": 0.24,
+   "status": 200,
+   "sec": 0.69,
    "final_url": "https://kind.krx.co.kr/external/2026/04/28/001484/20260428003174/68659.htm",
-   "bytes": 451,
+   "bytes": 213246,
    "ctype": "text/html",
-   "raw": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;kind&#46;krx&#46;co&#46;kr&#47;external&#47;2026&#47;04&#47;28&#47;001484&#47;20260428003174&#47;68659&#46;htm\" on this server.<P>\nReference&#32;&#35;18&#46;71643017&#46;1797390124&#46;5693ed10\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;71643017&#46;1797390124&#46;5693ed10</P>\n</BODY>\n</HTML>\n",
+   "raw": "<html>\n <head> \n  <meta content=\"gdi\" http-equiv=\"X-UA-TextLayoutMetrics\"> \n  <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\"> \n  <style>.xforms * { font-family: 돋움체;} .xforms_title * { font-size: 13pt; padding : 0 0 10 0;} .xforms table { font-size: 10px; padding:0px; border-collapse:collapse; color: #3D3D3D; } .xforms td { padding-left:0px; padding-top:0px; border-collapse:collapse; line-height:22px; color: #3D3D3D; /*text-align:right;*/ vertical-align:middle; border: 1px solid #7f7f7f; } .xforms span { /*display: inline-block;*/ padding-left:3px; padding-right: 1px; line-height:22px; padding-top:0px; padding-bottom:0px; text-align:left; vertical-align:middle; border: 0px solid #DBDBDB; } .xforms.img{ border : 0px; } .xforms a:link { color: #194866; text-decoration: none; } .xforms a:active { color: #194866; text-decoration: none; } .xforms a:visited { color: #194866; text-decoration: none; } .xforms A:hover { color:008BE3; text-decoration: none; } .xforms_input{ border: 0px solid #DBDBDB; padding-left:3px; padding-right: 1px; height:22px; padding-top:0px; padding-bottom:0px; text-align:left; }</style> \n  <title>:: 68659_ETF이익금분배 신고(분배금 안내)(일괄공시)</title> \n </head> \n <body> \n  <div class=\"xforms\"> \n   <div> \n    <div id=\"LIB_LC000\" style=\"width:600px;font-size:10pt;;padding:0 0 20 0\"> \n     <div> \n      <div> \n       <span style=\"width:600px;font-size:10pt;font-weight:bold;text-align:center;\">정정신고(보고)</span> \n       <table border=\"0\" bordercolordark=\"white\" bordercolorlight=\"#666666\" cellpadding=\"1\" cellspacing=\"0\" id=\"XFormD8_Form0_Table1\" style=\"margin:0px 0px 20px 0px;width:600px;font-size:10pt;\"> \n        <tbody> \n         <tr> \n          <td width=\"434\"> <span style=\"width:434px;font-size:10pt;text-align:right;\">정정일자</span> </td> \n          <td width=\"166\"> <span class=\"xforms_input\" style=\"width:166px;font-size:10pt;\">2026-04-28</span> </td> \n         </tr> \n        </tbody> \n       </table> \n       <table border=\"1\" bordercolordark=\"white\" bordercolorlight=\"#666666\" cellpadding=\"1\" cellspacing=\"0\" id=\"XFormD8_Form0_RepeatTable0\" style=\"margin:0px 0px 20px 0px;width:600px;font-size:10pt;border:1px solid #7f7f7f;\"> \n        <tbody> \n         <tr> \n          <td width=\"200\"> <span style=\"width:200px;font-size:10pt;\">1. 정정관련 공시서류</span> </td> \n          <td colspan=\"2\" width=\"400\"> <span class=\"xforms_input\" style=\"width:400px;font-size:10pt;\">ETF이익금분�",
    "name": "kind_etf_dist_doc",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 1.0,
+   "sec": 0.81,
    "final_url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=",
    "bytes": 64,
    "ctype": "application/json;charset=UTF-8",
    "raw": "{\"status\":\"100\",\"message\":\"인증키가 누락되었습니다.\"}",
    "name": "opendart_nokey",
    "ok": true
-  },
-  {
-   "status": 403,
-   "chars": 261,
-   "name": "kind_doc_text",
-   "ok": true
-  },
-  {
-   "status": 403,
-   "cookies": [],
-   "name": "kind_search_main",
-   "ok": false
-  },
-  {
-   "status": 403,
-   "bytes": 401,
-   "hits": 0,
-   "acptno": [],
-   "name": "kind_search_full",
-   "ok": false
-  },
-  {
-   "status": 403,
-   "bytes": 401,
-   "hits": 0,
-   "acptno": [],
-   "name": "kind_search_nomkt",
-   "ok": false
   }
  ]
 }
