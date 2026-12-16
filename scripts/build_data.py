@@ -9,7 +9,10 @@ Sources (all public pages, no API key):
   3. FunETF divBasic - 1-year return, and per-share taxable amount where the
      issuer publishes it (e.g. KODEX)
 
-Output: data/etf.json  (the previous file is kept if a required source fails)
+Output: data/etf.json
+  - If SEIBro is unreachable, the distribution history of the previous file is
+    reused (dist_asof / seibro_ok=false) and prices are still refreshed.
+  - If Naver also fails, the previous file is kept unchanged.
 """
 import datetime as dt
 import json
@@ -163,8 +166,44 @@ def funetf_one(isin):
 
 
 # ------------------------------------------------------------------ build
+def previous_data():
+    """Last good data/etf.json, or None."""
+    try:
+        d = json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return d if d.get("status") == "ok" and d.get("etfs") else None
+
+
+def dists_from_previous(prev):
+    """Rebuild the distribution list from the last good file (used when SEIBro is unreachable)."""
+    out = []
+    for e in prev["etfs"]:
+        for h in e.get("hist") or []:
+            out.append({"isin": e["isin"], "code": e["code"], "rec": h[0], "pay": h[1], "amt": h[2],
+                        "kind": "", "type": e.get("seibro_type", ""), "issuer": e.get("issuer", ""),
+                        "name": e.get("name", "")})
+    return out
+
+
 def build():
-    dists, seibro_total = seibro_distributions()
+    today_s = TODAY.strftime("%Y%m%d")
+    prev = previous_data()
+    prev_by_isin = {e["isin"]: e for e in prev["etfs"]} if prev else {}
+    seibro_ok = True
+    try:
+        dists, seibro_total = seibro_distributions()
+        dist_asof = today_s
+    except Exception as ex:
+        # SEIBro blocks automated access from time to time. Keep the site alive:
+        # reuse the last good distribution history and still refresh prices.
+        if not prev:
+            raise
+        seibro_ok, seibro_total = False, None
+        dist_asof = prev.get("dist_asof") or prev.get("asof")
+        dists = dists_from_previous(prev)
+        log(f"SEIBro unavailable ({ex}); reusing distribution history as of {dist_asof} "
+            f"({len(dists)} rows)")
     naver = naver_list()
 
     by_isin = {}
@@ -172,7 +211,6 @@ def build():
         by_isin.setdefault(d["isin"], []).append(d)
 
     window_start = (TODAY - dt.timedelta(days=365)).strftime("%Y%m%d")
-    today_s = TODAY.strftime("%Y%m%d")
     candidates = []
     for isin, evs in by_isin.items():
         nv = naver.get(isin[3:9])
@@ -186,9 +224,14 @@ def build():
     log(f"candidates (AUM >= {MIN_AUM_EOK} eok, paid in last 12m): {len(candidates)}")
 
     fun = {}
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        for isin, res in ex.map(funetf_one, candidates):
-            fun[isin] = res
+    # FunETF sits behind Cloudflare and may refuse GitHub runners; test once
+    # before spending ~20 minutes on retries for every ETF.
+    if candidates and funetf_one(candidates[0])[1] is None:
+        log("FunETF unreachable; keeping last known 1y return / taxable amounts")
+    else:
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for isin, res in ex.map(funetf_one, candidates):
+                fun[isin] = res
     fun_ok = sum(1 for v in fun.values() if v)
     log(f"FunETF ok: {fun_ok}/{len(candidates)}")
 
@@ -197,7 +240,10 @@ def build():
         nv = naver[isin[3:9]]
         evs = sorted(by_isin[isin], key=lambda e: e["rec"])
         f = fun.get(isin) or {}
-        taxmap = f.get("tax") or {}
+        pv = prev_by_isin.get(isin) or {}
+        taxmap = f.get("tax") or {h[0]: h[3] for h in pv.get("hist") or []
+                                  if len(h) > 3 and h[3] is not None}
+        ret1y = f.get("ret1y") if f else pv.get("ret1y")   # FunETF down -> keep last known value
         price = nv.get("nowVal")
         hist = []
         for e in evs:
@@ -215,7 +261,7 @@ def build():
             "cat": NAVER_TAB.get(nv.get("etfTabCode"), "other"),
             "covered_call": ("커버드콜" in name) or ("프리미엄" in name),
             "price": price, "nav": nv.get("nav"), "aum_eok": nv.get("marketSum"),
-            "ret3m": nv.get("threeMonthEarnRate"), "ret1y": f.get("ret1y"),
+            "ret3m": nv.get("threeMonthEarnRate"), "ret1y": ret1y,
             "dist12": amt12, "cnt12": len(recent),
             "yield12": (amt12 / price) if price else None,
             "tax_ratio": tax_ratio,
@@ -229,6 +275,8 @@ def build():
         "status": "ok",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "asof": today_s,
+        "dist_asof": dist_asof,
+        "seibro_ok": seibro_ok,
         "sources": {"seibro_rows": seibro_total, "naver": len(naver), "funetf_ok": fun_ok,
                     "candidates": len(candidates)},
         "min_aum_eok": MIN_AUM_EOK,
