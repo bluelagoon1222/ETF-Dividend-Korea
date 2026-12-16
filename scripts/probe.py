@@ -162,22 +162,38 @@ def kind():
         record("kind_doc_text", True, status=r.status_code, chars=len(txt))
     except Exception as e:
         record("kind_doc_text", False, error=str(e)[:300])
-    to_d = TODAY
-    fr_d = TODAY - dt.timedelta(days=31)
-    data = {"method": "searchDetailsSub", "currentPageSize": "100", "pageIndex": "1",
-            "orderMode": "1", "orderStat": "D", "forward": "details_sub",
-            "reportNm": "ETF이익금분배", "fromDate": fr_d.isoformat(), "toDate": to_d.isoformat()}
+    s = requests.Session()
+    s.headers.update({"User-Agent": UA})
+    main = "https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain"
     try:
-        r = requests.post("https://kind.krx.co.kr/disclosure/details.do", data=data,
-                          headers={"User-Agent": UA, "Referer": "https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain"},
-                          timeout=30)
-        txt = r.content.decode("utf-8", "replace")
-        (sdir / "kind_search_sample.html").write_text(txt[:60000], encoding="utf-8")
-        record("kind_search", r.status_code == 200, status=r.status_code, bytes=len(r.content),
-               hits=len(re.findall(r"ETF이익금분배", txt)), acptno=re.findall(r"openDisclsViewer\('(\d+)'", txt)[:5])
+        r0 = s.get(main, timeout=30)
+        record("kind_search_main", r0.status_code == 200, status=r0.status_code, cookies=sorted(s.cookies.keys()))
     except Exception as e:
-        record("kind_search", False, error=str(e)[:300])
-
+        record("kind_search_main", False, error=str(e)[:300])
+    fr_d, to_d = TODAY - dt.timedelta(days=31), TODAY
+    base = {"method": "searchDetailsSub", "currentPageSize": "100", "pageIndex": "1",
+            "orderMode": "1", "orderStat": "D", "forward": "details_sub",
+            "disclosureType01": "", "disclosureType02": "", "disclosureType03": "",
+            "disclosureType04": "", "disclosureType05": "", "disclosureType06": "",
+            "disclosureType07": "", "disclosureType08": "", "disclosureType09": "",
+            "disclosureType10": "", "disclosureType11": "", "disclosureType13": "",
+            "disclosureType14": "", "disclosureType20": "", "pDisclosureType01": "",
+            "searchCodeType": "", "repIsuSrtCd": "", "allRepIsuSrtCd": "", "oldSearchCorpName": "",
+            "searchCorpName": "", "business": "", "marketType": "", "settlementMonth": "",
+            "reportNm": "ETF이익금분배", "fromDate": fr_d.isoformat(), "toDate": to_d.isoformat()}
+    hdr = {"Referer": main, "X-Requested-With": "XMLHttpRequest",
+           "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"}
+    for label, extra in (("kind_search_full", {}), ("kind_search_nomkt", {"marketType": "", "reportNm": "이익금분배"})):
+        try:
+            r = s.post("https://kind.krx.co.kr/disclosure/details.do", data={**base, **extra}, headers=hdr, timeout=30)
+            txt = r.content.decode("utf-8", "replace")
+            (sdir / f"{label}.html").write_text(txt[:60000], encoding="utf-8")
+            record(label, r.status_code == 200 and "페이지 오류" not in txt, status=r.status_code, bytes=len(r.content),
+                   hits=len(re.findall(r"이익금분배", txt)),
+                   acptno=re.findall(r"openDisclsViewer\('(\d+)'", txt)[:5])
+        except Exception as e:
+            record(label, False, error=str(e)[:300])
+        time.sleep(1)
 
 if __name__ == "__main__":
     seibro()
