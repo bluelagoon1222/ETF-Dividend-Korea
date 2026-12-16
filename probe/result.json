@@ -1,9 +1,9 @@
 {
- "run_at_utc": "2026-12-16T03:29:34+00:00",
+ "run_at_utc": "2026-12-16T06:06:17+00:00",
  "results": [
   {
    "status": 200,
-   "sec": 1.1,
+   "sec": 0.95,
    "final_url": "https://seibro.or.kr/",
    "bytes": 34707,
    "cookies": [],
@@ -13,7 +13,7 @@
   },
   {
    "status": 200,
-   "sec": 1.13,
+   "sec": 0.68,
    "final_url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/etf/BIP_CNTS06030V.xml&menuNo=179",
    "bytes": 34707,
    "cookies": [],
@@ -23,7 +23,7 @@
   },
   {
    "status": 200,
-   "sec": 0.97,
+   "sec": 0.81,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -34,7 +34,7 @@
   },
   {
    "status": 200,
-   "sec": 3.4,
+   "sec": 0.81,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -45,7 +45,7 @@
   },
   {
    "status": 200,
-   "sec": 0.94,
+   "sec": 0.82,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -56,7 +56,7 @@
   },
   {
    "status": 200,
-   "sec": 0.93,
+   "sec": 0.8,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -67,7 +67,7 @@
   },
   {
    "status": 200,
-   "sec": 1.07,
+   "sec": 0.41,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -78,7 +78,7 @@
   },
   {
    "status": 200,
-   "sec": 1.02,
+   "sec": 0.8,
    "rows": 0,
    "list_cnt": null,
    "bytes": 545,
@@ -89,7 +89,7 @@
   },
   {
    "status": 403,
-   "sec": 0.74,
+   "sec": 0.9,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -98,7 +98,7 @@
   },
   {
    "status": 403,
-   "sec": 0.06,
+   "sec": 0.04,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -107,15 +107,15 @@
   },
   {
    "status": 200,
-   "sec": 1.48,
+   "sec": 1.14,
    "rows": 1199,
-   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 78220, \"risefall\": \"2\", \"changeVal\": 710, \"changeRate\": 0.92, \"nav\": 78184.0, \"threeMonthEarnRate\": -25.5627, \"quant\": 10396894, \"amonut\": 796475, \"marketSum\": 200791}]",
+   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 78255, \"risefall\": \"2\", \"changeVal\": 745, \"changeRate\": 0.96, \"nav\": 78293.0, \"threeMonthEarnRate\": -25.5627, \"quant\": 15721850, \"amonut\": 1214355, \"marketSum\": 200881}]",
    "name": "naver_etf_list",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 1.04,
+   "sec": 0.82,
    "final_url": "https://openplatform.seibro.or.kr/",
    "bytes": 545,
    "ctype": "text/html",
@@ -125,7 +125,7 @@
   },
   {
    "status": 200,
-   "sec": 0.7,
+   "sec": 1.68,
    "final_url": "https://seibro.or.kr/OpenPlatform/callOpenAPI.jsp?key=&apiId=getDivInfo&params=",
    "bytes": 545,
    "ctype": "text/html",
@@ -135,7 +135,7 @@
   },
   {
    "status": 401,
-   "sec": 1.0,
+   "sec": 0.71,
    "final_url": "https://apis.data.go.kr/B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1",
    "bytes": 260,
    "ctype": "application/xml",
@@ -145,7 +145,7 @@
   },
   {
    "status": 400,
-   "sec": 0.74,
+   "sec": 0.58,
    "final_url": "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json",
    "bytes": 218,
    "ctype": "application/json",
@@ -155,7 +155,7 @@
   },
   {
    "status": 200,
-   "sec": 0.44,
+   "sec": 0.48,
    "final_url": "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd",
    "bytes": 22006,
    "ctype": "text/html; charset=utf-8",
@@ -165,7 +165,7 @@
   },
   {
    "status": 401,
-   "sec": 0.35,
+   "sec": 0.4,
    "final_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd?basDd=20261215",
    "bytes": 47,
    "ctype": "application/json;charset=utf-8",
@@ -175,7 +175,7 @@
   },
   {
    "status": 200,
-   "sec": 0.52,
+   "sec": 0.34,
    "final_url": "https://kind.krx.co.kr/external/2026/04/28/001484/20260428003174/68659.htm",
    "bytes": 213246,
    "ctype": "text/html",
@@ -185,7 +185,7 @@
   },
   {
    "status": 200,
-   "sec": 0.73,
+   "sec": 0.61,
    "final_url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=",
    "bytes": 64,
    "ctype": "application/json;charset=UTF-8",
@@ -194,9 +194,38 @@
    "ok": true
   },
   {
-   "error": "DATA_GO_KR_KEY not set",
+   "status": 200,
+   "sec": 1.08,
+   "bytes": 34707,
+   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(e))}catch(n){a(n)}}function u(e){var n;e.done?o(e.value):(n=e.value,n instanceof t?n:new t((function(e){e(n)}))).then(i,c)}u((r=r.apply(e,n||[])).next())}))}function t(e,n){var t,r,o,a,i={label:0,sent:function(){if(1&o[0])throw o[1];return o[1]},trys:[],ops:[]};return a={next:c(0),throw:c(1),return:c(2)},\"function\"==typeof Symbol&&(a[Symbol.iterator]=function(){return this}),a;function c(c){return function(u){return function(c){if(t)throw new TypeError(\"Generator is already executing.\");for(;a&&(a=0,c[0]&&(i=0)),i;)try{if(t=1,r&&(o=2&c[0]?r.return:c[0]?r.throw||((o=r.return)&&o.call(r),0):r.next)&&!(o=o.call(r,c[1])).done)return o;switch(r=0,o&&(c=[2&c[0],o.value]),c[0]){case 0:case 1:o=c;break;case 4:return i.label++,{value:c[1],done:!1};case 5:i.label++,r=c[1],c=[0];continue;case 7:c=i.ops.pop(),i.trys.pop();continue;default:if(!(o=i.trys,(o=o.length>0&&o[o.length-1])||6!==c[0]&&2!==c[0])){i=0;continue}if(3===c[0]&&(!o||c[1]>o[0]&&c[1]<o[3])){i.label=c[1];break}if(6===c[0]&&i.label<o[1]){i.label=o[1],o=c;break}if(o&&i.label<o[2]){i.label=o[2],i.ops.push(c);break}o[2]&&i.ops.pop(),i.trys.pop();continue}c=n.call(e,i)}catch(u){c=[6,u],r=0}finally{t=o=0}if(5&c[0])throw c[1];return{value:c[0]?c[1]:void 0,done:!0}}([c,u])}}}function r(e,n,t){if(t||2===arguments.length)for(var r,o=0,a=n.length;o<a;o++)!r&&o in n||(r||(r=Array.prototype.slice.call(n,0,o)),r[o]=n[o]);return e.concat(r||Array.prototype.slice.call(n))}function o(e,n){return new Promise((function(t){return setTimeout(t,e,n)}))}function a(e){return!!e&&\"function\"==typeof e.then}function i(e,n){try{var t=e();a(t)?t.then((function(e){return n(!0,e)}),(function(e){return n(!1,e)})):n(!0,t)}catch(r){n(!1,r)}}function c(e,r,a){return void 0===a&&(a=16),n(this,void 0,void 0,(function(){var n,i,c;return t(this,(function(",
+   "name": "ksd_corp_getDivInfo_issucoCustno",
+   "ok": true
+  },
+  {
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "name": "ksd_corp_getDivInfo",
    "ok": false
+  },
+  {
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "name": "ksd_corp_getDivInfo",
+   "ok": false
+  },
+  {
+   "status": 400,
+   "sec": 0.6,
+   "bytes": 218,
+   "raw": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n",
+   "name": "ksd_corp_getDivSchedulInfo_rgtRsnDtailSortCd_stdDtFrom_stdDtTo",
+   "ok": false
+  },
+  {
+   "status": 200,
+   "sec": 1.02,
+   "bytes": 34707,
+   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(e))}catch(n){a(n)}}function u(e){var n;e.done?o(e.value):(n=e.value,n instanceof t?n:new t((function(e){e(n)}))).then(i,c)}u((r=r.apply(e,n||[])).next())}))}function t(e,n){var t,r,o,a,i={label:0,sent:function(){if(1&o[0])throw o[1];return o[1]},trys:[],ops:[]};return a={next:c(0),throw:c(1),return:c(2)},\"function\"==typeof Symbol&&(a[Symbol.iterator]=function(){return this}),a;function c(c){return function(u){return function(c){if(t)throw new TypeError(\"Generator is already executing.\");for(;a&&(a=0,c[0]&&(i=0)),i;)try{if(t=1,r&&(o=2&c[0]?r.return:c[0]?r.throw||((o=r.return)&&o.call(r),0):r.next)&&!(o=o.call(r,c[1])).done)return o;switch(r=0,o&&(c=[2&c[0],o.value]),c[0]){case 0:case 1:o=c;break;case 4:return i.label++,{value:c[1],done:!1};case 5:i.label++,r=c[1],c=[0];continue;case 7:c=i.ops.pop(),i.trys.pop();continue;default:if(!(o=i.trys,(o=o.length>0&&o[o.length-1])||6!==c[0]&&2!==c[0])){i=0;continue}if(3===c[0]&&(!o||c[1]>o[0]&&c[1]<o[3])){i.label=c[1];break}if(6===c[0]&&i.label<o[1]){i.label=o[1],o=c;break}if(o&&i.label<o[2]){i.label=o[2],i.ops.push(c);break}o[2]&&i.ops.pop(),i.trys.pop();continue}c=n.call(e,i)}catch(u){c=[6,u],r=0}finally{t=o=0}if(5&c[0])throw c[1];return{value:c[0]?c[1]:void 0,done:!0}}([c,u])}}}function r(e,n,t){if(t||2===arguments.length)for(var r,o=0,a=n.length;o<a;o++)!r&&o in n||(r||(r=Array.prototype.slice.call(n,0,o)),r[o]=n[o]);return e.concat(r||Array.prototype.slice.call(n))}function o(e,n){return new Promise((function(t){return setTimeout(t,e,n)}))}function a(e){return!!e&&\"function\"==typeof e.then}function i(e,n){try{var t=e();a(t)?t.then((function(e){return n(!0,e)}),(function(e){return n(!1,e)})):n(!0,t)}catch(r){n(!1,r)}}function c(e,r,a){return void 0===a&&(a=16),n(this,void 0,void 0,(function(){var n,i,c;return t(this,(function(",
+   "name": "ksd_corp_getIssucoCustnoByShortIsin_shortIsin",
+   "ok": true
   }
  ]
 }
