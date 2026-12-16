@@ -145,11 +145,44 @@ def official():
         time.sleep(0.5)
 
 
+def ksd_corp():
+    """data.go.kr KSD corporate-info service (getDivInfo): do ETF distributions come back?
+    Needs the DATA_GO_KR_KEY secret; skipped when it is not set."""
+    import os
+    from urllib.parse import unquote
+    key = unquote(os.getenv("DATA_GO_KR_KEY", "").strip())
+    if not key:
+        record("ksd_corp_getDivInfo", False, error="DATA_GO_KR_KEY not set")
+        return
+    base = "https://apis.data.go.kr/B552481/CorpSvc"
+    to_d, fr_d = TODAY, TODAY - dt.timedelta(days=60)
+    trials = (
+        ("getDivInfo", {"issucoCustno": "263629"}),            # 미래에셋자산운용 (TIGER), from SEIBro ETF rows
+        ("getDivInfo", {"issucoCustno": "263629", "rgtStdDt": to_d.strftime("%Y%m%d")}),
+        ("getDivInfo", {"isin": "KR7102110004"}),             # TIGER 200
+        ("getDivSchedulInfo", {"rgtRsnDtailSortCd": "", "stdDtFrom": fr_d.strftime("%Y%m%d"),
+                               "stdDtTo": to_d.strftime("%Y%m%d")}),
+        ("getIssucoCustnoByShortIsin", {"shortIsin": "102110"}),
+    )
+    for op, extra in trials:
+        params = {"serviceKey": key, "pageNo": 1, "numOfRows": 20, "resultType": "json", **extra}
+        t = time.time()
+        try:
+            r = requests.get(f"{base}/{op}", params=params, headers={"User-Agent": UA}, timeout=30)
+            record(f"ksd_corp_{op}_{'_'.join(extra)}", r.status_code == 200, status=r.status_code,
+                   sec=round(time.time() - t, 2), bytes=len(r.content),
+                   raw=r.content[:2500].decode("utf-8", "replace"))
+        except Exception as e:
+            record(f"ksd_corp_{op}", False, error=str(e)[:300])
+        time.sleep(0.5)
+
+
 if __name__ == "__main__":
     seibro()
     funetf()
     naver()
     official()
+    ksd_corp()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"run_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                "results": results}, ensure_ascii=False, indent=1), encoding="utf-8")
