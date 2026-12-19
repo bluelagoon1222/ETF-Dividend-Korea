@@ -1,95 +1,95 @@
 {
- "run_at_utc": "2026-12-16T06:06:17+00:00",
+ "run_at_utc": "2026-12-19T18:13:20+00:00",
  "results": [
   {
    "status": 200,
-   "sec": 0.95,
+   "sec": 1.13,
    "final_url": "https://seibro.or.kr/",
-   "bytes": 34707,
+   "bytes": 6036,
    "cookies": [],
-   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-car",
    "name": "seibro_home",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.68,
+   "sec": 0.54,
    "final_url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/etf/BIP_CNTS06030V.xml&menuNo=179",
-   "bytes": 34707,
+   "bytes": 6036,
    "cookies": [],
-   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-car",
    "name": "seibro_page",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.81,
+   "sec": 0.55,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_count_build",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.81,
+   "sec": 0.53,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_list30_build",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.82,
+   "sec": 0.54,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_count_y1",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.8,
+   "sec": 0.56,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_list30_y1",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.41,
+   "sec": 0.54,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_count_m3",
    "ok": false
   },
   {
    "status": 200,
-   "sec": 0.8,
+   "sec": 0.54,
    "rows": 0,
    "list_cnt": null,
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>한국예탁결제원 홈페이지 Error 안내</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"요청하신 페이지를 표시할 수 없습니다. (문의처) 대표전화 Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* 기본 설정 */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* 전체 영역 */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* 안내문 영역 */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* 상단 */\r\n.notice-lab",
    "name": "seibro_list30_m3",
    "ok": false
   },
   {
    "status": 403,
-   "sec": 0.9,
+   "sec": 0.43,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -98,7 +98,7 @@
   },
   {
    "status": 403,
-   "sec": 0.04,
+   "sec": 0.03,
    "rows": 0,
    "with_tax": 0,
    "raw": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n<title>Attention Required! | Cloudflare</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/s",
@@ -107,55 +107,45 @@
   },
   {
    "status": 200,
-   "sec": 1.14,
+   "sec": 1.6,
    "rows": 1199,
-   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 78255, \"risefall\": \"2\", \"changeVal\": 745, \"changeRate\": 0.96, \"nav\": 78293.0, \"threeMonthEarnRate\": -25.5627, \"quant\": 15721850, \"amonut\": 1214355, \"marketSum\": 200881}]",
+   "raw": "[{\"itemcode\": \"069500\", \"etfTabCode\": 1, \"itemname\": \"KODEX 200\", \"nowVal\": 80075, \"risefall\": \"5\", \"changeVal\": -145, \"changeRate\": -0.18, \"nav\": 80235.0, \"threeMonthEarnRate\": -26.6248, \"quant\": 17582990, \"amonut\": 1414371, \"marketSum\": 209756}]",
    "name": "naver_etf_list",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.82,
+   "sec": 1.06,
    "final_url": "https://openplatform.seibro.or.kr/",
-   "bytes": 545,
+   "bytes": 6050,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>íêµ­ìíê²°ì ì ííì´ì§ Error ìë´</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"ìì²­íì  íì´ì§ë¥¼ íìí  ì ììµëë¤. (ë¬¸ìì²) ëíì í Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* ê¸°ë³¸ ì¤ì  */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* ì ì²´ ìì­ */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* ìë´ë¬¸ ìì­ */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* ìë¨ */\r\n.notice-label {\r\n    margin-bottom: 22px;\r\n    color: #174b78;\r\n    font-size: 13px;\r\n    font-weight: 700;\r\n    letter-spacing: 1.5px;\r\n}\r\n\r\n.notice-title {\r\n    margin: 0 0 16px;\r\n    font-size: 30px;\r\n    font-weight: 700;\r\n    line-height: 1.4;\r\n    word-break: keep-all;\r\n}\r\n\r\n.notice-description {\r\n    margin: 0;\r\n    color: #666;\r\n    font-size: 15px;\r\n    line-height: 1.8;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* êµ¬ë¶ì  */\r\n.notice-divider {\r\n    height: 1px;\r\n    margin: 32px 0;\r\n    background: #e5e8ec;\r\n}\r\n\r\n/* ë³¸ë¬¸ */\r\n.notice-section {\r\n    margin-bottom: 32px;\r\n}\r\n\r\n.notice-section:last-child {\r\n    margin-bottom: 0;\r\n}\r\n\r\n.section-title {\r\n    margin: 0 0 14px;\r\n    font-size: 18px;\r\n    font-weight: 700;\r\n    line-height: 1.5;\r\n}\r\n\r\n.section-text {\r\n    margin: 0;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.9;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* ìì¸ë´ì© ë°ì¤ */\r\n.detail-box {\r\n    padding: 24px 28px;\r\n    background: #f6f8fa;\r\n    border-radius: 5px;\r\n}\r\n\r\n.detail-item {\r\n    margin-bottom: 22px;\r\n}\r\n\r\n.detail-item:last-child {\r\n    margin-bottom: 0;\r\n}\r\n\r\n.detail-title {\r\n    display: block;\r\n    margin-bottom: 8px;\r\n    font-size: 15px;\r\n    font-weight: 700;\r\n}\r\n\r\n.detail-text {\r\n    margin: 0;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.8;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* ì¡°ì¹ë´ì© ë¶ë¦¿ ëª©ë¡ */\r\n.detail-list {\r\n    margin: 0;\r\n    padding-left: 20px;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.9;\r\n    word-break: keep-all;\r\n}\r\n\r\n.detail-list li {\r\n    padding-left: 2px;\r\n ",
    "name": "seibro_openplatform_home",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 1.68,
+   "sec": 0.54,
    "final_url": "https://seibro.or.kr/OpenPlatform/callOpenAPI.jsp?key=&apiId=getDivInfo&params=",
-   "bytes": 545,
+   "bytes": 6036,
    "ctype": "text/html",
-   "raw": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html class=\"no-js\" lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\" />\r\n<title>íêµ­ìíê²°ì ì ííì´ì§ Error ìë´</title>\r\n<style>\r\n.wrap {width:800px; margin:0 auto;}\r\n</style>\r\n</head>\r\n\r\n <body>\r\n\t<div class=\"wrap\">\r\n\t\t<p><img src=\"http://www.ksd.or.kr/ext/images/main/error.png\" alt=\"ìì²­íì  íì´ì§ë¥¼ íìí  ì ììµëë¤. (ë¬¸ìì²) ëíì í Tel. 1577-6600\"></p>\r\n\t</div>\r\n </body>\r\n</html>",
+   "raw": "<!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n<title>SERVICE NOTICE</title>\r\n\r\n<style>\r\n/* ê¸°ë³¸ ì¤ì  */\r\n* {\r\n    box-sizing: border-box;\r\n}\r\n\r\nhtml, body {\r\n    margin: 0;\r\n    padding: 0;\r\n    min-height: 100%;\r\n}\r\n\r\nbody {\r\n    background: #f5f7fa;\r\n    color: #222;\r\n    font-family: \"Pretendard\", \"Noto Sans KR\",\r\n                 \"Malgun Gothic\", sans-serif;\r\n}\r\n\r\n/* ì ì²´ ìì­ */\r\n.notice-container {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 100vh;\r\n    min-height: 100svh;\r\n    padding: 40px 20px;\r\n}\r\n\r\n/* ìë´ë¬¸ ìì­ */\r\n.notice-card {\r\n    width: 100%;\r\n    max-width: 820px;\r\n    padding: 56px 64px;\r\n    background: #fff;\r\n    border: 1px solid #e8ebef;\r\n    border-radius: 8px;\r\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);\r\n}\r\n\r\n/* ìë¨ */\r\n.notice-label {\r\n    margin-bottom: 22px;\r\n    color: #174b78;\r\n    font-size: 13px;\r\n    font-weight: 700;\r\n    letter-spacing: 1.5px;\r\n}\r\n\r\n.notice-title {\r\n    margin: 0 0 16px;\r\n    font-size: 30px;\r\n    font-weight: 700;\r\n    line-height: 1.4;\r\n    word-break: keep-all;\r\n}\r\n\r\n.notice-description {\r\n    margin: 0;\r\n    color: #666;\r\n    font-size: 15px;\r\n    line-height: 1.8;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* êµ¬ë¶ì  */\r\n.notice-divider {\r\n    height: 1px;\r\n    margin: 32px 0;\r\n    background: #e5e8ec;\r\n}\r\n\r\n/* ë³¸ë¬¸ */\r\n.notice-section {\r\n    margin-bottom: 32px;\r\n}\r\n\r\n.notice-section:last-child {\r\n    margin-bottom: 0;\r\n}\r\n\r\n.section-title {\r\n    margin: 0 0 14px;\r\n    font-size: 18px;\r\n    font-weight: 700;\r\n    line-height: 1.5;\r\n}\r\n\r\n.section-text {\r\n    margin: 0;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.9;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* ìì¸ë´ì© ë°ì¤ */\r\n.detail-box {\r\n    padding: 24px 28px;\r\n    background: #f6f8fa;\r\n    border-radius: 5px;\r\n}\r\n\r\n.detail-item {\r\n    margin-bottom: 22px;\r\n}\r\n\r\n.detail-item:last-child {\r\n    margin-bottom: 0;\r\n}\r\n\r\n.detail-title {\r\n    display: block;\r\n    margin-bottom: 8px;\r\n    font-size: 15px;\r\n    font-weight: 700;\r\n}\r\n\r\n.detail-text {\r\n    margin: 0;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.8;\r\n    word-break: keep-all;\r\n}\r\n\r\n/* ì¡°ì¹ë´ì© ë¶ë¦¿ ëª©ë¡ */\r\n.detail-list {\r\n    margin: 0;\r\n    padding-left: 20px;\r\n    color: #555;\r\n    font-size: 15px;\r\n    line-height: 1.9;\r\n    word-break: keep-all;\r\n}\r\n\r\n.detail-list li {\r\n    padding-left: 2px;\r\n ",
    "name": "seibro_openapi_nokey",
    "ok": true
   },
   {
-   "status": 401,
-   "sec": 0.71,
-   "final_url": "https://apis.data.go.kr/B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1",
-   "bytes": 260,
-   "ctype": "application/xml",
-   "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NULL</errMsg>\n  <returnAuthMsg>서비스 접근거부</returnAuthMsg>\n  <returnReasonCode>20</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?numOfRows=1&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9c67b97ef0>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'",
    "name": "datagokr_ksd_corp_getDivInfo_nokey",
-   "ok": true
+   "ok": false
   },
   {
-   "status": 400,
-   "sec": 0.58,
-   "final_url": "https://apis.data.go.kr/1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json",
-   "bytes": 218,
-   "ctype": "application/json",
-   "raw": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetSecuritiesProductInfoService/getETFPriceInfo?numOfRows=1&pageNo=1&resultType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9c67be8620>, 'Connectio",
    "name": "datagokr_fsc_etf_price_nokey",
-   "ok": true
+   "ok": false
   },
   {
    "status": 200,
-   "sec": 0.48,
+   "sec": 0.45,
    "final_url": "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd",
    "bytes": 22006,
    "ctype": "text/html; charset=utf-8",
@@ -165,7 +155,7 @@
   },
   {
    "status": 401,
-   "sec": 0.4,
+   "sec": 0.45,
    "final_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd?basDd=20261215",
    "bytes": 47,
    "ctype": "application/json;charset=utf-8",
@@ -174,18 +164,18 @@
    "ok": true
   },
   {
-   "status": 200,
-   "sec": 0.34,
+   "status": 403,
+   "sec": 0.21,
    "final_url": "https://kind.krx.co.kr/external/2026/04/28/001484/20260428003174/68659.htm",
-   "bytes": 213246,
+   "bytes": 451,
    "ctype": "text/html",
-   "raw": "<html>\n <head> \n  <meta content=\"gdi\" http-equiv=\"X-UA-TextLayoutMetrics\"> \n  <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\"> \n  <style>.xforms * { font-family: 돋움체;} .xforms_title * { font-size: 13pt; padding : 0 0 10 0;} .xforms table { font-size: 10px; padding:0px; border-collapse:collapse; color: #3D3D3D; } .xforms td { padding-left:0px; padding-top:0px; border-collapse:collapse; line-height:22px; color: #3D3D3D; /*text-align:right;*/ vertical-align:middle; border: 1px solid #7f7f7f; } .xforms span { /*display: inline-block;*/ padding-left:3px; padding-right: 1px; line-height:22px; padding-top:0px; padding-bottom:0px; text-align:left; vertical-align:middle; border: 0px solid #DBDBDB; } .xforms.img{ border : 0px; } .xforms a:link { color: #194866; text-decoration: none; } .xforms a:active { color: #194866; text-decoration: none; } .xforms a:visited { color: #194866; text-decoration: none; } .xforms A:hover { color:008BE3; text-decoration: none; } .xforms_input{ border: 0px solid #DBDBDB; padding-left:3px; padding-right: 1px; height:22px; padding-top:0px; padding-bottom:0px; text-align:left; }</style> \n  <title>:: 68659_ETF이익금분배 신고(분배금 안내)(일괄공시)</title> \n </head> \n <body> \n  <div class=\"xforms\"> \n   <div> \n    <div id=\"LIB_LC000\" style=\"width:600px;font-size:10pt;;padding:0 0 20 0\"> \n     <div> \n      <div> \n       <span style=\"width:600px;font-size:10pt;font-weight:bold;text-align:center;\">정정신고(보고)</span> \n       <table border=\"0\" bordercolordark=\"white\" bordercolorlight=\"#666666\" cellpadding=\"1\" cellspacing=\"0\" id=\"XFormD8_Form0_Table1\" style=\"margin:0px 0px 20px 0px;width:600px;font-size:10pt;\"> \n        <tbody> \n         <tr> \n          <td width=\"434\"> <span style=\"width:434px;font-size:10pt;text-align:right;\">정정일자</span> </td> \n          <td width=\"166\"> <span class=\"xforms_input\" style=\"width:166px;font-size:10pt;\">2026-04-28</span> </td> \n         </tr> \n        </tbody> \n       </table> \n       <table border=\"1\" bordercolordark=\"white\" bordercolorlight=\"#666666\" cellpadding=\"1\" cellspacing=\"0\" id=\"XFormD8_Form0_RepeatTable0\" style=\"margin:0px 0px 20px 0px;width:600px;font-size:10pt;border:1px solid #7f7f7f;\"> \n        <tbody> \n         <tr> \n          <td width=\"200\"> <span style=\"width:200px;font-size:10pt;\">1. 정정관련 공시서류</span> </td> \n          <td colspan=\"2\" width=\"400\"> <span class=\"xforms_input\" style=\"width:400px;font-size:10pt;\">ETF이익금분�",
+   "raw": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;kind&#46;krx&#46;co&#46;kr&#47;external&#47;2026&#47;04&#47;28&#47;001484&#47;20260428003174&#47;68659&#46;htm\" on this server.<P>\nReference&#32;&#35;18&#46;49643717&#46;1797703846&#46;2b542ec6\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;49643717&#46;1797703846&#46;2b542ec6</P>\n</BODY>\n</HTML>\n",
    "name": "kind_etf_dist_doc",
    "ok": true
   },
   {
    "status": 200,
-   "sec": 0.61,
+   "sec": 0.98,
    "final_url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=",
    "bytes": 64,
    "ctype": "application/json;charset=UTF-8",
@@ -194,38 +184,29 @@
    "ok": true
   },
   {
-   "status": 200,
-   "sec": 1.08,
-   "bytes": 34707,
-   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(e))}catch(n){a(n)}}function u(e){var n;e.done?o(e.value):(n=e.value,n instanceof t?n:new t((function(e){e(n)}))).then(i,c)}u((r=r.apply(e,n||[])).next())}))}function t(e,n){var t,r,o,a,i={label:0,sent:function(){if(1&o[0])throw o[1];return o[1]},trys:[],ops:[]};return a={next:c(0),throw:c(1),return:c(2)},\"function\"==typeof Symbol&&(a[Symbol.iterator]=function(){return this}),a;function c(c){return function(u){return function(c){if(t)throw new TypeError(\"Generator is already executing.\");for(;a&&(a=0,c[0]&&(i=0)),i;)try{if(t=1,r&&(o=2&c[0]?r.return:c[0]?r.throw||((o=r.return)&&o.call(r),0):r.next)&&!(o=o.call(r,c[1])).done)return o;switch(r=0,o&&(c=[2&c[0],o.value]),c[0]){case 0:case 1:o=c;break;case 4:return i.label++,{value:c[1],done:!1};case 5:i.label++,r=c[1],c=[0];continue;case 7:c=i.ops.pop(),i.trys.pop();continue;default:if(!(o=i.trys,(o=o.length>0&&o[o.length-1])||6!==c[0]&&2!==c[0])){i=0;continue}if(3===c[0]&&(!o||c[1]>o[0]&&c[1]<o[3])){i.label=c[1];break}if(6===c[0]&&i.label<o[1]){i.label=o[1],o=c;break}if(o&&i.label<o[2]){i.label=o[2],i.ops.push(c);break}o[2]&&i.ops.pop(),i.trys.pop();continue}c=n.call(e,i)}catch(u){c=[6,u],r=0}finally{t=o=0}if(5&c[0])throw c[1];return{value:c[0]?c[1]:void 0,done:!0}}([c,u])}}}function r(e,n,t){if(t||2===arguments.length)for(var r,o=0,a=n.length;o<a;o++)!r&&o in n||(r||(r=Array.prototype.slice.call(n,0,o)),r[o]=n[o]);return e.concat(r||Array.prototype.slice.call(n))}function o(e,n){return new Promise((function(t){return setTimeout(t,e,n)}))}function a(e){return!!e&&\"function\"==typeof e.then}function i(e,n){try{var t=e();a(t)?t.then((function(e){return n(!0,e)}),(function(e){return n(!1,e)})):n(!0,t)}catch(r){n(!1,r)}}function c(e,r,a){return void 0===a&&(a=16),n(this,void 0,void 0,(function(){var n,i,c;return t(this,(function(",
-   "name": "ksd_corp_getDivInfo_issucoCustno",
-   "ok": true
-  },
-  {
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629 (Caused by ConnectTimeoutError(<HTTPSConnection(host",
    "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629&rgtStdDt=20261220 (Caused by ConnectTimeoutError(<HT",
    "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "status": 400,
-   "sec": 0.6,
-   "bytes": 218,
-   "raw": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n",
-   "name": "ksd_corp_getDivSchedulInfo_rgtRsnDtailSortCd_stdDtFrom_stdDtTo",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&isin=KR7102110004 (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
+   "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "status": 200,
-   "sec": 1.02,
-   "bytes": 34707,
-   "raw": "\n<script type = 'module'> \n/**\n * FingerprintJS v3.4.1 - Copyright (c) FingerprintJS, Inc, 2023 (https://fingerprint.com)\n * Licensed under the MIT (http://www.opensource.org/licenses/mit-license.php) license.\n *\n * This software contains code from open-source projects:\n * MurmurHash3 by Karan Lyons (https://github.com/karanlyons/murmurHash3.js)\n */\nvar e=function(){return e=Object.assign||function(e){for(var n,t=1,r=arguments.length;t<r;t++)for(var o in n=arguments[t])Object.prototype.hasOwnProperty.call(n,o)&&(e[o]=n[o]);return e},e.apply(this,arguments)};function n(e,n,t,r){return new(t||(t=Promise))((function(o,a){function i(e){try{u(r.next(e))}catch(n){a(n)}}function c(e){try{u(r.throw(e))}catch(n){a(n)}}function u(e){var n;e.done?o(e.value):(n=e.value,n instanceof t?n:new t((function(e){e(n)}))).then(i,c)}u((r=r.apply(e,n||[])).next())}))}function t(e,n){var t,r,o,a,i={label:0,sent:function(){if(1&o[0])throw o[1];return o[1]},trys:[],ops:[]};return a={next:c(0),throw:c(1),return:c(2)},\"function\"==typeof Symbol&&(a[Symbol.iterator]=function(){return this}),a;function c(c){return function(u){return function(c){if(t)throw new TypeError(\"Generator is already executing.\");for(;a&&(a=0,c[0]&&(i=0)),i;)try{if(t=1,r&&(o=2&c[0]?r.return:c[0]?r.throw||((o=r.return)&&o.call(r),0):r.next)&&!(o=o.call(r,c[1])).done)return o;switch(r=0,o&&(c=[2&c[0],o.value]),c[0]){case 0:case 1:o=c;break;case 4:return i.label++,{value:c[1],done:!1};case 5:i.label++,r=c[1],c=[0];continue;case 7:c=i.ops.pop(),i.trys.pop();continue;default:if(!(o=i.trys,(o=o.length>0&&o[o.length-1])||6!==c[0]&&2!==c[0])){i=0;continue}if(3===c[0]&&(!o||c[1]>o[0]&&c[1]<o[3])){i.label=c[1];break}if(6===c[0]&&i.label<o[1]){i.label=o[1],o=c;break}if(o&&i.label<o[2]){i.label=o[2],i.ops.push(c);break}o[2]&&i.ops.pop(),i.trys.pop();continue}c=n.call(e,i)}catch(u){c=[6,u],r=0}finally{t=o=0}if(5&c[0])throw c[1];return{value:c[0]?c[1]:void 0,done:!0}}([c,u])}}}function r(e,n,t){if(t||2===arguments.length)for(var r,o=0,a=n.length;o<a;o++)!r&&o in n||(r||(r=Array.prototype.slice.call(n,0,o)),r[o]=n[o]);return e.concat(r||Array.prototype.slice.call(n))}function o(e,n){return new Promise((function(t){return setTimeout(t,e,n)}))}function a(e){return!!e&&\"function\"==typeof e.then}function i(e,n){try{var t=e();a(t)?t.then((function(e){return n(!0,e)}),(function(e){return n(!1,e)})):n(!0,t)}catch(r){n(!1,r)}}function c(e,r,a){return void 0===a&&(a=16),n(this,void 0,void 0,(function(){var n,i,c;return t(this,(function(",
-   "name": "ksd_corp_getIssucoCustnoByShortIsin_shortIsin",
-   "ok": true
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivSchedulInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&rgtRsnDtailSortCd=&stdDtFrom=20261021&stdDtTo=20261220 (Caused by",
+   "name": "ksd_corp_getDivSchedulInfo",
+   "ok": false
+  },
+  {
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getIssucoCustnoByShortIsin?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&shortIsin=102110 (Caused by ConnectTimeoutError(<HTTPSCo",
+   "name": "ksd_corp_getIssucoCustnoByShortIsin",
+   "ok": false
   }
  ]
 }
