@@ -145,6 +145,16 @@ def official():
         time.sleep(0.5)
 
 
+def scrub(text, key):
+    """Never write the API key into the public result file."""
+    import re
+    from urllib.parse import quote
+    for k in {key, quote(key, safe="")}:
+        if k:
+            text = text.replace(k, "***")
+    return re.sub(r"(serviceKey=)[^&\s'\"]+", r"\1***", text)
+
+
 def ksd_corp():
     """data.go.kr KSD corporate-info service (getDivInfo): do ETF distributions come back?
     Needs the DATA_GO_KR_KEY secret; skipped when it is not set."""
@@ -171,9 +181,9 @@ def ksd_corp():
             r = requests.get(f"{base}/{op}", params=params, headers={"User-Agent": UA}, timeout=30)
             record(f"ksd_corp_{op}_{'_'.join(extra)}", r.status_code == 200, status=r.status_code,
                    sec=round(time.time() - t, 2), bytes=len(r.content),
-                   raw=r.content[:2500].decode("utf-8", "replace"))
+                   raw=scrub(r.content[:2500].decode("utf-8", "replace"), key))
         except Exception as e:
-            record(f"ksd_corp_{op}", False, error=str(e)[:300])
+            record(f"ksd_corp_{op}", False, error=scrub(str(e), key)[:300])
         time.sleep(0.5)
 
 

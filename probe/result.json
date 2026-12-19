@@ -184,27 +184,27 @@
    "ok": true
   },
   {
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629 (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=***&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629 (Caused by ConnectTimeoutError(<HTTPSConnection(host",
    "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629&rgtStdDt=20261220 (Caused by ConnectTimeoutError(<HT",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=***&pageNo=1&numOfRows=20&resultType=json&issucoCustno=263629&rgtStdDt=20261220 (Caused by ConnectTimeoutError(<HT",
    "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&isin=KR7102110004 (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivInfo?serviceKey=***&pageNo=1&numOfRows=20&resultType=json&isin=KR7102110004 (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
    "name": "ksd_corp_getDivInfo",
    "ok": false
   },
   {
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivSchedulInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&rgtRsnDtailSortCd=&stdDtFrom=20261021&stdDtTo=20261220 (Caused by",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getDivSchedulInfo?serviceKey=***&pageNo=1&numOfRows=20&resultType=json&rgtRsnDtailSortCd=&stdDtFrom=20261021&stdDtTo=20261220 (Caused by",
    "name": "ksd_corp_getDivSchedulInfo",
    "ok": false
   },
   {
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getIssucoCustnoByShortIsin?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=20&resultType=json&shortIsin=102110 (Caused by ConnectTimeoutError(<HTTPSCo",
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552481/CorpSvc/getIssucoCustnoByShortIsin?serviceKey=***&pageNo=1&numOfRows=20&resultType=json&shortIsin=102110 (Caused by ConnectTimeoutError(<HTTPSCo",
    "name": "ksd_corp_getIssucoCustnoByShortIsin",
    "ok": false
   }
